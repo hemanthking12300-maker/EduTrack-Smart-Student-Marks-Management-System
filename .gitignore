@@ -1,0 +1,24 @@
+# Compiled / Build artifacts
+target/
+backend/target/
+frontend/dist/
+frontend/build/
+node_modules/
+frontend/node_modules/
+
+# Environment & Secrets
+.env
+.env.local
+*.env
+backend/src/main/resources/application-local.properties
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
